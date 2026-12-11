@@ -1,0 +1,1 @@
+FOSS Lab 2This project is created as part of theGit and Version Control practical activity.It contains examples of Free and Open SourceSoftware tools.
